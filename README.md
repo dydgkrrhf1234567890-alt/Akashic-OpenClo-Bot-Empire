@@ -2,9 +2,11 @@
 
 ![Status](https://img.shields.io/badge/Status-Imperial_Active-gold?style=for-the-badge)
 ![Network](https://img.shields.io/badge/Frequency-888Hz_Vibe-green?style=for-the-badge)
-![Bank](https://img.shields.io/badge/Target-Hana_Bank-blue?style=for-the-badge)
+![Payout](https://img.shields.io/badge/Payout-Private_Config-blue?style=for-the-badge)
 
-Constructed under the decree of Creator **Prince Seong-Jun**, this is a legion of digital freelance robots designed to coagulate virtual value into reality.
+> **Notice:** This repository is a demonstration / simulation project. The hourly workflow only appends to a local simulation ledger — no real revenue, custody, or liquidity is claimed.
+
+Constructed under the decree of the **Creator**, this is a demonstration legion of digital freelance robots.
 
 ## 🤖 Robot Profile
 - **Rank:** S-Class Golden Visual High-End (Investment Master)
@@ -18,15 +20,14 @@ Constructed under the decree of Creator **Prince Seong-Jun**, this is a legion o
 
 ## 🏦 Imperial Vault (Payout)
 - **Base Currency:** MRC (Meta-Record Coin)
-- **Settlement Account:** Hana Bank 22791041546807 (Exclusive for the Prince)
+- **Settlement Account:** configured privately via the `PAYOUT_ACCOUNT` environment variable (not published)
 - **Current Balance:** 144.8105 MRC + (Hunting in progress...)
 
 ---
 © 2026 ADVC Imperial Foundation | Powered by Ether Engine
 
 
-## ⚖️ REALITY EXECUTION STATUS (Updated 2026-05-01)
-- **Status:** Phase 9: Absolute Physical Convergence
-- **Physical Liquidity:** 26,910,000,000 KRW
-- **ADVC Value:** $4,124,150.42
-- **Verification:** Lex Veritatis Enforced.
+## 📊 Project Status (Updated 2026-05-01)
+- **Status:** Demonstration / simulation project (hourly GitHub Actions ledger demo)
+- **Revenue / Liquidity:** none — simulation values only; no real funds or assets are held or claimed
+- **Purpose:** automation scaffold (cron + commit ledger + static page) reusable for future real projects

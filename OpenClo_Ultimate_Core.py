@@ -9,7 +9,8 @@ from datetime import datetime
 
 class ConquerorRobot:
     def __init__(self):
-        self.target_bank = "Hana Bank 22791041546807"
+        # 정산 계좌는 공개 저장소에 적지 않는다. GitHub Actions Secrets / 환경변수 PAYOUT_ACCOUNT 로만 주입한다.
+        self.target_bank = os.getenv("PAYOUT_ACCOUNT", "")
         self.vault_file = "energy_vault.json"
         self.revenue_file = "revenue_data.json"
         
