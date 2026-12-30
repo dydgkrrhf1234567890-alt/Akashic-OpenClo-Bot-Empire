@@ -1,5 +1,5 @@
 {
-    "total_mrc": 88210.81049999999,
+    "total_mrc": 88246.31049999999,
     "last_update": "2026-04-03 21:00:00",
     "missions": [
         {
@@ -12389,6 +12389,11 @@
         },
         {
             "time": "2026-12-30 16:42:18.524110",
+            "mission": "External Hunt [COAGULATED]",
+            "earnings": 35.5
+        },
+        {
+            "time": "2026-12-30 22:35:13.619646",
             "mission": "External Hunt [COAGULATED]",
             "earnings": 35.5
         }
